@@ -108,13 +108,6 @@
 - [ ] 문서/가이드 업데이트
 - [ ] 번들 사이즈 리포트 확인
 
-<!-- Quick Actions for GitLab -->
-
-/label ~"type::" ~"area::frontend"
-/assign @
-/milestone %
-/estimate
-
 ---
 
 ### 🔧 기술 상세 정보
@@ -133,7 +126,7 @@
 
 ```json
 {
-  "type": "merge_request",
+  "type": "pull_request",
   "module": "fe/",
   "keywords": [],
   "related": [],
